@@ -1,1 +1,0 @@
-# Gumica-start-BGM
